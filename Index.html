@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        div#capa-superior {
+            background-color: black;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+        }
+        label {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="capa-superior">
+        <label for="Idioma">Idioma</label>
+        <select name="" id="idioma" onclick="cambioIdioma()">
+            <option value="es" selected>Español</option>
+            <option value="en">Inglés</option>
+        </select>
+        <label for="" id="espa">Español:</label>
+        <input type="radio" name="idioma" id="espa" value="es">
+        <label for="" id="english">Inglés:</label>
+        <input type="radio" name="lenguage" id="english" value="en">
+        <img src="" alt="">
+    </div>
+    <h1 id="titulo1">
+        Bienvenid@ a Consultoría Bosco
+    </h1>
+    <h2 id="titulo2">El lugar donde su empresa empieza a crecer</h2>
+    <p id="parrafo">El consultoria Bosco teenmos soluciones para su empresa, en marketing Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt perspiciatis, nostrum et, hic alias quas sit eius optio commodi repellat a odio soluta, adipisci beatae consequatur itaque deleniti. A, est!</p>
+    <script>
+        function cambioIdioma(){
+            let idioma = document.getElementById("Idioma").value;
+            if (idioma == "es")
+            document.getElementById("titulo1").innerHTML = "Bienvenid@ a Consultoría Bosco"
+            document.getElementById("titulo2").innerHTML = "El lugar donde su empresa empieza a crecer"
+            if (idioma == "en")
+            document.getElementById("titulo1").innerHTML = "Welcome to Bosco Consulting"
+            document.getElementById("titulo2").innerHTML = "The place where your company starts to grow"
+        
+        }
+    </script>
+</body>
+</html>
